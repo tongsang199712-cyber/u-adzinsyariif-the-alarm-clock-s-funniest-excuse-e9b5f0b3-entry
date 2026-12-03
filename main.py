@@ -1,3 +1,4 @@
+# One-line entry: the alarm clock defends itself against the snooze button.
 # main.py — make.fun entry for "The Alarm Clock's Funniest Excuse"
 # (competition slug: u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3)
 #
